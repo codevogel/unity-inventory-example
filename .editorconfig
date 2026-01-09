@@ -1,0 +1,10 @@
+[*]
+indent_style = tab
+indent_size = 3
+
+# IDE0044: Add readonly modifier
+dotnet_diagnostic.IDE0044.severity = none
+
+# IDE0044: Add readonly modifier
+dotnet_diagnostic.IDE0044.severity = silent
+
